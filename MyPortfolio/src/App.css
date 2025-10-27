@@ -1,0 +1,30 @@
+body{
+    overflow-x: hidden;
+}
+
+.bg-color{
+    background-color: black;
+}
+.text-color{
+    color: #2b94ea;
+}
+.text-size{
+    font-size: 14px;
+}
+.text-size2{
+    font-size: 7px;
+}
+.text-size4{
+    font-size: 13px;
+}
+
+.my-font{
+    font-family:  Georgia, serif;
+}
+
+.heading{
+    font-size:50px;
+}
+.bg-transparent{
+    background: transparent !important; ;
+}
